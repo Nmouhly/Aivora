@@ -1,0 +1,57 @@
+
+# Python virtual environment
+backend/venv/
+# Flask cache / uploads
+backend/*.pem
+backend/tmp/
+backend/cache/
+# Generated models
+/backend/models/*.pkl
+
+# Generated APIs
+/backend/generated_apis/*.py
+/backend/generated_apis/*.json
+
+# ========================================
+# NODE / REACT / NEXT.JS
+# ========================================
+frontend/node_modules/
+frontend/npm-debug.log*
+frontend/yarn-debug.log*
+frontend/yarn-error.log*
+frontend/pnpm-debug.log*
+frontend/.next/
+/frontend/next-env.d.ts
+
+# Next.js build output
+frontend/next/
+frontend/next/cache/
+
+
+# ========================================
+# FRONTEND BUILD FILES
+# ========================================
+
+
+# ========================================
+# EDITOR FILES
+# ========================================
+.vscode/
+.idea/
+*.swp
+
+# Local credentials and runtime artifacts
+.env
+.env.*
+!.env.example
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.tsbuildinfo
+/backend/uploaded_csv/
+/backend/models/model_*_metadata.json
+/backend/models/model_*_encoders.json
+
+# Local copies of data without a verified redistribution license
+/backend/data/Iris.csv
+/backend/data/ecg_data (1).csv
